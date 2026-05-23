@@ -1,0 +1,2 @@
+# Data-Analysis__internship
+Cognifyz_technologies
